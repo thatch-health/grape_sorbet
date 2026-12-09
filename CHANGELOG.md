@@ -1,3 +1,8 @@
+## 0.4.0 (2026-12-09)
+
+- Make `GrapeEntityName` compatible with grape-oas (#41). Reading `entity_name` on a class that never set one now raises `NoMethodError` instead of `RuntimeError`, and returns `nil` on a subclass whose parent set one. `respond_to?(:entity_name)` is unchanged.
+- Move the repository to the thatch-oss organization (#141)
+
 ## 0.3.0 (2026-09-14)
 
 ⚠️ This release is a BREAKING CHANGE. ⚠️
