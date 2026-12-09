@@ -48,8 +48,8 @@ jobs:
 
       - name: Configure git author
         run: |
-          git config user.name "thatch-dependabuddy[bot]"
-          git config user.email "300683223+thatch-dependabuddy[bot]@users.noreply.github.com"
+          git config user.name "thatch-oss-dependabuddy[bot]"
+          git config user.email "367169078+thatch-oss-dependabuddy[bot]@users.noreply.github.com"
         shell: bash
 
       - uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
