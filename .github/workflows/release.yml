@@ -23,8 +23,6 @@ jobs:
       id-token: write
 
     env:
-      # Keep the bundle out of the system gems. release-gem signs the gem with sigstore-cli outside the bundle,
-      # and sigstore 0.2.3 fails with the bundle's json 3.x ("unknown keywords: allow_blank, ...").
       BUNDLE_PATH: vendor/bundle
 
     steps:
